@@ -5,3 +5,4 @@ server/uploads/resumes/
 .env
 server/.env
 client/.env
+server/data/
